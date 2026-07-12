@@ -50,9 +50,7 @@ VoyageAI is an AI-powered travel chatbot that recommends destinations based on u
 
 The source code for this project is currently being organized and will be uploaded in future updates.
 
-## Authors
+## Author
 
-- Harini S A
-- Yella Kamalika
-- Ramya Joshi
-- Aditi
+Harini S A
+Global Academy Of Technology
